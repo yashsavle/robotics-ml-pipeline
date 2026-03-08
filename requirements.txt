@@ -1,0 +1,12 @@
+# Python dependencies for the robotics ML pipeline tools and training
+# Install inside the dev container: `pip install -r requirements.txt`
+# Note: ROS Python packages such as `rclpy` are provided by the ROS
+# installation and do **not** need to (and cannot) be installed via pip.
+
+numpy
+pandas
+opencv-python
+torch
+mlflow
+streamlit
+plotly

@@ -1,0 +1,28 @@
+services:
+  dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/workspace
+    working_dir: /workspace
+    tty: true
+    ports:
+      - "8501:8501" # dashboard
+      - "8502:8502" # live sensor viz
+
+  mlflow:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ..:/workspace
+    working_dir: /workspace
+    ports:
+      - "5001:5001"
+    command: >
+      mlflow server
+      --backend-store-uri sqlite:////workspace/mlflow.db
+      --default-artifact-root file:/workspace/mlruns
+      --host 0.0.0.0
+      --port 5001

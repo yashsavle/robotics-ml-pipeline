@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+install/
+log/
+*.egg-info/
+
+# Data and models (can be large)
+data/
+models/
+mlruns/
+mlflow.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp

@@ -1,0 +1,14 @@
+{
+  "model": "TinyCNN",
+  "num_classes": 3,
+  "class_names": [
+    "Left (0)",
+    "Center (1)",
+    "Right (2)"
+  ],
+  "dataset_path": "/workspace/data/dataset_balanced",
+  "total_epochs_trained": 5,
+  "final_val_acc": 1.0,
+  "final_val_loss": 1.5616296836195463e-05,
+  "timestamp": "2026-03-08T22:17:19.832980"
+}
